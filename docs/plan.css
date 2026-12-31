@@ -1,0 +1,18 @@
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;z-index:9}
+.sheet{display:grid;grid-template-columns:300px minmax(0,1fr);gap:0 56px;padding-inline:max(4vw,18px,calc((100vw - 1320px)/2))}
+aside{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:28px 8px 40px 4px;font-size:16px;line-height:1.35}
+aside label{font-weight:700;display:block;margin-bottom:6px}#find{width:100%;font:inherit;color:inherit;padding:10px 12px;border:1px solid #7b7e6d;border-radius:4px;background:#fff}#find:focus-visible{outline:3px solid var(--teal);outline-offset:1px}
+#count{margin:8px 0 0;color:var(--soft)}aside ul,aside ol{list-style:none;margin:0;padding:0}aside li a{display:block;padding:5px 0;color:var(--ink);text-decoration:none}aside li a:hover{text-decoration:underline}
+#found{margin-bottom:10px}#found li{padding:6px 0 10px;border-bottom:1px solid #dcded1}#found a{font-weight:700;color:var(--red)}#found small,#found p{color:var(--soft);font-size:15px;margin:0;overflow-wrap:anywhere}
+summary{font:700 20px Alegreya,Georgia,serif;cursor:pointer;padding:14px 0 6px}summary:focus-visible{outline:3px solid var(--teal)}
+aside [aria-current]{font-weight:700;color:var(--red)}.toc .l3 a{padding-left:16px;color:var(--soft)}
+.plan main{padding:34px 0 60px;overflow-wrap:break-word}.plan main h1{font-size:clamp(32px,4vw,48px)}.plan main h2{font-size:32px;margin-top:1.9em}.plan main h3{font-size:25px;margin-top:1.8em}.plan main h4{font:700 19px "Alegreya Sans",sans-serif;margin:1.5em 0 0}
+.plan main :is(h1,h2,h3,h4){scroll-margin-top:16px}.plan main p,.plan main li{max-width:74ch}.plan main li{margin:.3em 0}.plan main ul,.plan main ol{padding-left:24px}
+.plan main figure{margin:22px 0;max-width:1000px}.plan main figure img{width:auto;max-width:100%;max-height:88vh}
+.plan code{font:15px/1.4 Consolas,Menlo,monospace;background:#eff0e8;padding:1px 4px;border-radius:3px;overflow-wrap:anywhere}
+.wide{overflow-x:auto;margin:18px 0}.wide table{border-collapse:collapse;font-size:16.5px;line-height:1.4}.wide th,.wide td{text-align:left;vertical-align:top;padding:9px 18px 9px 0;border-bottom:1px solid #d5d7ca;min-width:90px}.wide th{border-bottom:2px solid var(--ink)}
+.plan main .cards{list-style:none;padding:0;margin:0 0 44px;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px 28px}.cards a{font:700 20px Alegreya,Georgia,serif}.plan .cards p{margin:2px 0 0;color:var(--soft);font-size:16px}
+.next{margin-top:56px}
+@media(max-width:900px){.sheet{grid-template-columns:minmax(0,1fr)}aside{position:static;max-height:none;padding-bottom:0}aside details{border-top:1px solid #d5d7ca}aside li a{padding:9px 0}}
+@media print{header,aside,footer,.next,.cards{display:none!important}.sheet{display:block}}
+.plan blockquote{margin:18px 0;padding:14px 20px;background:#eff0e8;border-radius:4px;max-width:74ch}.plan blockquote p{margin:0}.plan main hr{border:0;margin:40px 0 0}

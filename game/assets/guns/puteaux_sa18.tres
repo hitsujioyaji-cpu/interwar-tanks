@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GunSpecs" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gun_specs.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "37 mm Puteaux SA 18"
+calibre_mm = 37.0
+shell_kg = 0.56
+velocity = 388.0
+drag = 0.00067
+pierce_100m = 20.0
+reload_s = 6.0
+spread_mrad = 1.0
+he_radius = 3.5
+sources = "Checked 2026-12-26.
+0.56 kg, 388 m/s, pierces 20 mm at 100 m and 15 mm at 400 m (17 and 12 mm at 30 degrees). That table is calculated, not measured: https://wwiitanks.co.uk/FORM-Gun_Data.php?I=39
+10 rounds a minute in practice, 15 at most: https://en.wikipedia.org/wiki/Puteaux_SA_18
+Drag is worked out from the two piercing values. ESTIMATES: spread, and how far the explosive shell reaches."

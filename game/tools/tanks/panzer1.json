@@ -1,0 +1,26 @@
+{
+ "name": "panzer1",
+ "source": "panzer1_paint/web/tank.glb",
+ "zones": {"hull": 0, "turret": 1, "running": 2, "fender": 3, "cage": 3, "trough": 3, "wheels": 4, "tracks": 5, "gun": 6, "tools": 7, "silencer": 8},
+ "parts": {
+  "Hull": ["hull", "running", "fender", "cage", "trough", "tools", "silencer"],
+  "Turret": ["turret"],
+  "Gun": ["gun"]
+ },
+ "wheels": "wheels",
+ "tracks": "tracks",
+ "drop_inner_walls": true,
+ "move_pieces": [{"what": "gun shield", "from": "Turret", "to": "Gun", "at": [-0.214, 1.5325, 1.552]}],
+ "turret_pivot": [-0.214, 1.975, 1.41],
+ "gun_pivot": [-0.214, 1.539, 1.552],
+ "muzzle": [-0.214, 1.017, 1.5615],
+ "muzzles": [[0.002, 1.017, 1.5615], [-0.43, 1.017, 1.5615]],
+ "budget": {"Hull": 20500, "Turret": 4300, "Gun": 2600, "wheel_big": 960, "wheel_small": 170, "link": 400},
+ "budget_far": [{"Hull": 9100, "Turret": 1900, "Gun": 700, "link": 60}, {"Hull": 2200, "Turret": 520, "Gun": 180}],
+ "own": {"HullFar": {"fender": [1500, 520]}, "Gun": {"turret": [900, 330, 110]}}, "thin_min": 0.6, "no_skin": ["Turret"], "gun_skin": 0.012, "link_keep_low": 0,
+ "uv_scale": {"Turret": 1.15, "Gun": 1.5, "wheel": 1.0, "link": 1.5},
+ "texture": 2048,
+ "notes": ["Positions are in Blender space of the untouched model: x left, y towards the tail, z up, metres.",
+           "gun_pivot is an estimate: the middle of the gun shield.",
+           "The turret sits 0.214 m to the tank's right. Everything inside the tank is left out until the interiors (step 7)."]
+}

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GunSpecs" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gun_specs.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "two 7.92 mm MG 13"
+calibre_mm = 7.92
+shell_kg = 0.0118
+velocity = 785.0
+drag = 0.0012
+pierce_100m = 8.0
+reload_s = 0.15
+spread_mrad = 3.0
+he_radius = 0.0
+automatic = true
+sources = "Checked 2026-12-26: two MG 13, useless against tanks except very close: https://en.wikipedia.org/wiki/Panzer_I
+ESTIMATES: everything else."

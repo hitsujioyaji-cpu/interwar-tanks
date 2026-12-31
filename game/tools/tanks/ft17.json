@@ -1,0 +1,23 @@
+{
+ "name": "ft17",
+ "source": "ft17_paint/web/tank.glb",
+ "zones": {"hull": 0, "turret": 1, "running": 2, "tail": 3, "wheels": 4, "tracks": 5, "gun": 6, "springs": 7, "exhaust": 8, "plates": 9},
+ "parts": {
+  "Hull": ["hull", "running", "tail", "exhaust", "springs", "plates"],
+  "Turret": ["turret"],
+  "Gun": ["gun"]
+ },
+ "wheels": "wheels",
+ "tracks": "tracks",
+ "move_pieces": [{"what": "gun shield", "from": "Turret", "to": "Gun", "at": [0.0, 1.212, 1.646]}],
+ "turret_pivot": [0.0, 1.745, 1.44],
+ "gun_pivot": [0.0, 1.25, 1.625],
+ "muzzle": [-0.044, 0.944, 1.635],
+ "budget": {"Hull": 22000, "Turret": 7000, "Gun": 1200, "wheel_big": 1100, "wheel_small": 190, "link": 420},
+ "budget_far": [{"Hull": 8500, "Turret": 2900, "Gun": 500, "link": 110}, {"Hull": 2100, "Turret": 650, "Gun": 130}],
+ "thin_zones": {"tail": 260},
+ "uv_scale": {"Turret": 1.15, "Gun": 1.6, "wheel": 1.0, "link": 1.5},
+ "texture": 2048,
+ "notes": ["Positions are in Blender space of the untouched model: x left, y towards the tail, z up, metres.",
+           "gun_pivot is an estimate: the middle of the gun shield. Check it before the gun elevates (step 3)."]
+}

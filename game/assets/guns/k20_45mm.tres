@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GunSpecs" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gun_specs.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "45 mm 20-K"
+calibre_mm = 45.0
+shell_kg = 1.43
+velocity = 760.0
+drag = 0.0007
+pierce_100m = 50.0
+reload_s = 5.0
+spread_mrad = 0.7
+he_radius = 5.0
+automatic = false
+sources = "Checked 2026-12-26: 45 mm L/46 gun in the T-26 of 1933: https://en.wikipedia.org/wiki/T-26
+ESTIMATES, from memory: shell weight, 760 m/s (a game wiki says 820), piercing, loading time, drag, spread, explosive reach."

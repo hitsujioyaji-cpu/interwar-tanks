@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Running, testing and converting | Interwar Tanks</title><meta name="description" content="Start the game, run its checks, convert a tank, and what is still missing. From the plan of the game Interwar Tanks.">
+<link rel="canonical" href="https://hitsujioyaji-cpu.github.io/interwar-tanks/plan/running.html"><link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../plan.css"></head><body class="plan">
+<a class="skip" href="#text">Skip to the text</a>
+<header><a class="brand" href="../">Interwar Tanks</a><nav><a href="../#battle">The battle</a><a href="../#tanks">The tanks</a><a href="./">The plan</a><a href="https://github.com/hitsujioyaji-cpu/interwar-tanks">GitHub</a></nav></header>
+<div class="sheet"><aside><label for="find">Search the whole plan</label><input id="find" type="search" autocomplete="off" placeholder="For example: hit camera"><p id="count" role="status"></p><ol id="found"></ol>
+<details open><summary>Documents</summary><ul><li><a href="index.html">The plan and its history</a></li><li><a href="design.html">The design</a></li><li><a href="models.html">Rules for new models</a></li><li><a href="running.html" aria-current=page>Running, testing and converting</a></li></ul></details><details class="toc"><summary>On this page</summary><ul><li class="l2"><a href="#run-it">Run it</a></li><li class="l3"><a href="#firing-range">Firing range</a></li><li class="l3"><a href="#driving-course">Driving course</a></li><li class="l3"><a href="#compare-with-the-original">Compare with the original</a></li><li class="l2"><a href="#convert-a-tank">Convert a tank</a></li><li class="l2"><a href="#how-driving-works">How driving works</a></li><li class="l2"><a href="#how-guns-and-damage-work">How guns and damage work</a></li><li class="l2"><a href="#how-the-battle-works">How the battle works</a></li><li class="l2"><a href="#how-the-tank-is-built">How the tank is built</a></li><li class="l2"><a href="#placeholders-and-limits">Placeholders and limits</a></li></ul></details></aside>
+<main id="text"><h1 id="interwar-tanks">Interwar Tanks</h1>
+<p>A strategy game about 1930s armour, made in Godot 4.7.1. The plan is in <code>DESIGN.md</code>, the rules for new models in <code>MODEL_SPEC.md</code>.</p>
+<p><strong>State:</strong> step 5 of 9, under way: the Panzer I is the real model now; the T-26 and CV-33 wait for their models. A prototype battle can be played: take a ridge with four tanks and two squads against a computer opponent. The map is made up, and there is no sound yet.</p>
+<h2 id="run-it">Run it</h2>
+<pre><code>godot --path game
+</code></pre>
+<p>The battle opens. Take the ridge beyond the river and hold it for a minute. Expect one counterattack.</p>
+<p>From above:</p>
+<div class="wide" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Xbox controller</th>
+<th>Keyboard and mouse</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>left stick; right stick</td>
+<td>W A S D; Q E, wheel</td>
+<td>move the view; turn and zoom</td>
+</tr>
+<tr>
+<td>A</td>
+<td>left click; right click</td>
+<td>select what is in the middle; with a unit selected: go there, or attack that enemy</td>
+</tr>
+<tr>
+<td>RB held and A</td>
+<td>Shift and right click</td>
+<td>go there afterwards</td>
+</tr>
+<tr>
+<td>X, RB+X, RB+B</td>
+<td>X, G, B</td>
+<td>hold, face there, back away</td>
+</tr>
+<tr>
+<td>Y</td>
+<td>Enter</td>
+<td>get into the selected tank</td>
+</tr>
+<tr>
+<td>LB RB</td>
+<td>Tab, 1-6</td>
+<td>previous and next unit</td>
+</tr>
+<tr>
+<td>pad down, left, right</td>
+<td>7</td>
+<td>everybody, tanks, infantry</td>
+</tr>
+<tr>
+<td>pad up</td>
+<td>F</td>
+<td>twice as fast</td>
+</tr>
+<tr>
+<td>View, Menu</td>
+<td>Backspace, Space</td>
+<td>go to the last alert, pause (orders still work)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Quick start:</strong> in the briefing press X (N on the keyboard), or start the game with <code>-- near</code>. Your units then begin over the river, about 200 m from the ridge and just out of reach of the anti-tank guns; the enemy squad at the bridge is left out.</p>
+<p>Squads are picked by pointing at any man, or with the mouse on their card. They are numbered 5 and 6, because A and B are buttons.</p>
+<p>Inside a tank: left stick drives, right stick looks, RT fires, LT gun sight (the gun first swings to what you look at), RB machine gun with tracers (T-26), B brake, pad left/right changes the shell, X the others follow or hold, Y leaves.</p>
+<p>Getting in does not end the order given on the map: the driver goes on until you move the left stick. Hold B to stop for a shot, let go and he drives on. A cannon hit also opens a small window on the target, and a shell that finishes a gun or a vehicle brings a slow zoom (any button ends it). View, or V on the keyboard, switches between zoom and window, window only, and off; the choice is kept. After every shot a line says what it did (a miss is measured only from enemies already spotted). Finished enemies stay on the map, grey and crossed out; a wrecked gun smokes.</p>
+<p>Checks, with the <code>_console.exe</code>: <code>--headless --fixed-fps 60 res://scenes/battle.tscn -- test &lt;name&gt; seed &lt;n&gt;</code>. Names: map, stand, drive, weapons (seed 1-7 picks the pair), pad, inside, sight, orders, results, camera, guns, select (every way to pick a unit), infantry (time to clear a trench; add <code>45</code> or <code>37</code>), breaks (when men run), quick (the quick start; <code>save</code> for pictures), battle (a careful commander plays it out), rush (a careless one). Add <code>trace</code> to follow a battle. <code>-- shots</code> saves pictures, <code>--resolution 1920x1080 -- bench twelve</code> measures 12 fighting tanks.</p>
+<h3 id="firing-range">Firing range</h3>
+<p>Add <code>res://scenes/test_range.tscn</code> to the command above.</p>
+<div class="wide" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W S, A D</td>
+<td>drive, steer</td>
+</tr>
+<tr>
+<td>Space</td>
+<td>brake</td>
+</tr>
+<tr>
+<td>right click</td>
+<td>on the ground: go there (with Shift, afterwards). On an enemy: your gunner attacks it</td>
+</tr>
+<tr>
+<td>V</td>
+<td>look through the gun sight; the mouse aims, left button fires</td>
+</tr>
+<tr>
+<td>T</td>
+<td>enemies fire back, or stop</td>
+</tr>
+<tr>
+<td>X</td>
+<td>cancel orders</td>
+</tr>
+<tr>
+<td>Q E, R F</td>
+<td>turret, gun</td>
+</tr>
+<tr>
+<td>drag, wheel, C</td>
+<td>camera; C looks from above</td>
+</tr>
+<tr>
+<td>N</td>
+<td>next paint scheme (12)</td>
+</tr>
+<tr>
+<td>Backspace</td>
+<td>set everything up again</td>
+</tr>
+</tbody>
+</table></div>
+<p>With an Xbox controller (it takes over when you touch it; any key or mouse button takes over again):</p>
+<div class="wide" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>left stick, B</td>
+<td>drive and steer, brake</td>
+</tr>
+<tr>
+<td>right stick</td>
+<td>look; the turret follows at its own speed</td>
+</tr>
+<tr>
+<td>RT, LT</td>
+<td>fire, gun sight while held</td>
+</tr>
+<tr>
+<td>A</td>
+<td>gunner attacks the enemy in the middle of the view, or drive to the ground there</td>
+</tr>
+<tr>
+<td>X</td>
+<td>cancel</td>
+</tr>
+<tr>
+<td>Y</td>
+<td>from above and back</td>
+</tr>
+<tr>
+<td>pad up/down, left/right</td>
+<td>zoom, paint scheme</td>
+</tr>
+<tr>
+<td>View, Menu</td>
+<td>enemies fire back, set up again</td>
+</tr>
+</tbody>
+</table></div>
+<p>The white dot is where you look, the ring where the gun points: green = loaded.</p>
+<p>In the sight, the marks 1 2 3 4 6 are hundreds of metres: put the mark for the distance on the target.</p>
+<p>Checks, with the <code>_console.exe</code>:</p>
+<ul>
+<li><code>--headless --fixed-fps 60 res://scenes/test_range.tscn -- test &lt;name&gt;</code>: gun and damage tests. Names: aim, flight, armour, parts, effects, gunner, duel, keys, pad (simulated controller).</li>
+<li><code>res://scenes/test_range.tscn -- shots</code>: pictures in <code>compare/pictures</code>.</li>
+</ul>
+<h3 id="driving-course">Driving course</h3>
+<p>Add <code>res://scenes/test_drive.tscn</code> to the command above. Same driving keys.</p>
+<p>The course has slopes of 20-42 degrees, steps of 0.3-0.9 m, trenches of 1.5-2.8 m, a wall, and hills to the south.</p>
+<p>Checks, with the <code>_console.exe</code>:</p>
+<ul>
+<li><code>--headless --fixed-fps 60 res://scenes/test_drive.tscn -- test &lt;name&gt;</code>: a measured driving test, a few seconds each. Names: flat, turn, slopes, steps, trenches, hold, orders, rough, controls.</li>
+<li>The same scene with <code>-- shots</code>: pictures in <code>compare/pictures</code>. With <code>--resolution 1920x1080 -- bench</code>: 12 driving tanks.</li>
+</ul>
+<h3 id="compare-with-the-original">Compare with the original</h3>
+<p>Add <code>res://scenes/test_model.tscn</code> to the command above for the FT-17, or <code>res://scenes/test_model.tscn -- tank panzer1</code> for the Panzer I.</p>
+<div class="wide" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>drag, wheel</td>
+<td>turn and zoom the camera</td>
+</tr>
+<tr>
+<td>O</td>
+<td>switch between the game model and the full-detail original</td>
+</tr>
+<tr>
+<td>1 2 3, 0</td>
+<td>near, middle and far version; 0 = by distance</td>
+</tr>
+<tr>
+<td>N</td>
+<td>next paint scheme (12)</td>
+</tr>
+<tr>
+<td>A D, R F, W S</td>
+<td>turret, gun, tracks</td>
+</tr>
+</tbody>
+</table></div>
+<p>Checks: add <code>shots</code> (after <code>--</code>) to save the comparison pictures in <code>compare/pictures</code>, or <code>--resolution 1920x1080</code> and <code>bench</code> to measure 12 tanks.</p>
+<h2 id="convert-a-tank">Convert a tank</h2>
+<ol>
+<li>
+<p>Write <code>tools/tanks/&lt;name&gt;.json</code> (copy <code>ft17.json</code>). It says which meshes belong to which part, and where the turret and gun turn.</p>
+</li>
+<li>
+<p><code>blender -b --factory-startup --python tools/convert_tank.py -- tanks/&lt;name&gt;.json assets/&lt;name&gt;</code> (1 to 2 minutes). Add <code>--stop</code> to see only the triangle counts, before the baking.</p>
+</li>
+<li>
+<p><code>python tools/paint_export/export_paint.py &lt;paint shop web folder&gt; &lt;name&gt; &lt;output folder&gt;</code>, then copy <code>designs.json</code>, <code>drip.png</code> and <code>marks_*.png</code> to <code>assets/&lt;name&gt;/paint/</code>, and <code>noise.f32</code> to <code>assets/shared/</code>.</p>
+</li>
+<li>
+<p>Import once in Godot, run <code>sh tools/import_settings.sh assets/&lt;name&gt;</code>, and import again. Without this the wear map is damaged on import.</p>
+</li>
+<li>
+<p>If the paint shop has its own places for signs, tyres and soot: write <code>shaders/places/&lt;name&gt;.gdshaderinc</code> from its <code>materials.js</code>, and two short shaders like <code>tank_paint_panzer1.gdshader</code> and <code>tank_paint_original_panzer1.gdshader</code>. Tanks without them use the FT-17's places.</p>
+</li>
+<li>
+<p>Write <code>assets/&lt;name&gt;/&lt;name&gt;_specs.tres</code>. From then on the battle uses the model instead of the boxes.</p>
+</li>
+<li>
+<p>Look at all three versions and the gun at both ends of its range: <code>test_model.tscn -- tank &lt;name&gt; shots</code>.</p>
+</li>
+</ol>
+<p>Settings in the json beyond the FT-17's: <code>drop_inner_walls</code> leaves out the inside of the armour; <code>own</code> gives large thin plates such as fenders their own share of triangles; <code>no_skin</code> for a turret that is open below; <code>muzzles</code> for several barrels.</p>
+<p>The source model is only read. <code>--original</code> also saves the full-detail model for comparing; move it to <code>compare/</code>.</p>
+<h2 id="how-driving-works">How driving works</h2>
+<ul>
+<li><code>scripts/tank_body.gd</code>: about 50 rays around the two tracks carry the weight and push the tank. Solid shapes just inside them stop it at walls and grip on sharp edges.</li>
+<li>Steering is by clutch and brake, as in the real tank: one track is held back and the other keeps driving. It cannot turn on the spot with the tracks running in opposite directions.</li>
+<li><code>scripts/tank_driver.gd</code>: the computer driver. It sets the same <code>throttle</code>, <code>steer</code> and <code>brake</code> as the player, and finds its way with Godot's navigation mesh.</li>
+<li><code>assets/&lt;name&gt;/&lt;name&gt;_specs.tres</code>: weight, engine, speeds and grip, with sources and a list of estimates.</li>
+</ul>
+<h2 id="how-guns-and-damage-work">How guns and damage work</h2>
+<ul>
+<li><code>scripts/tank_weapon.gd</code>: turret and gun with their own speeds, loading and firing. Player and computer gunner set the same controls.</li>
+<li><code>scripts/tank_gunner.gd</code>: the computer gunner. It guesses the distance, waits for a clear shot, and corrects after each round.</li>
+<li><code>scripts/shells.gd</code>: shells fly with gravity and drag, and are tested against the real surface of the tank (the 12,000 triangle version).</li>
+<li><code>scripts/tank_damage.gd</code>: the plate's thickness and the angle decide whether a shell goes through. If it does, it is followed inside to crew, engine, gearbox, fuel and ammunition.</li>
+<li><code>assets/guns/&lt;gun&gt;.tres</code> holds each gun, <code>&lt;name&gt;_specs.tres</code> each tank's armour and what is inside, with sources and estimates.</li>
+<li><code>scripts/effects.gd</code>: flash, smoke, fire, dirt and shell marks, all made in code.</li>
+</ul>
+<h2 id="how-the-battle-works">How the battle works</h2>
+<ul>
+<li><code>scripts/battle.gd</code>: forces, who sees whom, winning and losing. <code>battle_ground.gd</code>: the map. <code>computer.gd</code>: the enemy commander, who knows only what his units have seen.</li>
+<li><code>scripts/unit.gd</code> is the base for <code>tank_unit.gd</code>, <code>squad.gd</code> and <code>field_gun.gd</code>. Player and computer give the same orders.</li>
+<li><code>scripts/battle_view.gd</code> and <code>battle_hud.gd</code>: camera, buttons, markers.</li>
+<li><code>scripts/box_tank.gd</code>: plain stand-ins for the T-26 and Panzer I. A converted model in <code>assets/&lt;name&gt;/</code> replaces them by itself, as it did for the Panzer I.</li>
+</ul>
+<h2 id="how-the-tank-is-built">How the tank is built</h2>
+<ul>
+<li><strong>Paint</strong> is worked out in <code>shaders/tank_paint.gdshaderinc</code>, a port of the FT-17 paint shop's <code>materials.js</code>. One tank carries every scheme. If the pattern rules change there, change them here too.</li>
+<li><strong>Baked maps:</strong> normal, and wear (distance to outward edges, to inward edges, rivets, openness to light).</li>
+<li><strong>Versions:</strong> about 40,000 triangles, 12,000 from 45 m, 3,000 from 140 m. Tracks are extra: 64 links of 420, or 124 from 45 m.</li>
+<li><strong>Tracks</strong> are single links placed pin to pin on the outline measured from the model.</li>
+</ul>
+<h2 id="placeholders-and-limits">Placeholders and limits</h2>
+<ul>
+<li>The FT-17 climbs a 0.6 m step but not 0.8 m; the source says 0.91 m for the US-built version. It gets up, then balances just short of tipping forward. The centre of mass is an estimate.</li>
+<li>No gears, engine sound, dust, track marks or soft ground. The hull does not rock on its springs separately from the tracks.</li>
+<li>The battle: the map is made up, not Morata. The T-26 is a box, the soldiers plain figures, the anti-tank gun a few blocks. No FT-17 is documented at Jarama so far.</li>
+<li>How well men see, shoot, take cover and lose their nerve, how far shells reach, and when a crew gives up are all estimates.</li>
+<li>The enemy commander has one plan: defend, then one counterattack. The anti-tank guns never move.</li>
+<li>Tanks steer round each other only simply. Avoids slopes above 31 degrees.</li>
+<li>Frame rate at 1920x1080 (RTX 5060 Ti, 2026-12-27, Plasticity open in the background): 448 on average in the battle, 339 with 12 tanks fighting (slowest 1%: 131). Physics takes about 7.4 ms of the 16.7 ms a step with 12 (4.9 before the real Panzer I, reason not looked into), so platoons need faster driving code.</li>
+<li>Armour thickness by plate comes from a player's table, and the gun's piercing figures are calculated, not measured. Turret and gun speed, rounds carried, spread, the gunner's errors and everything inside the tank are estimates.</li>
+<li>No splinters from the plate itself.</li>
+<li>The crew are two places inside the hull, not figures. In a battle a crew may bail out after the second hole. Nobody takes over a dead man's job. Nothing can be repaired.</li>
+<li>A broken track is laid out behind the tank in one go; it does not run off the wheels. Shells and tanks pass through it.</li>
+<li>Smoke does not hide a tank from the computer gunner.</li>
+<li>How low the guns go: no manual found. T-26 -7 to +22 degrees (game wikis disagree: -6 to -10), Panzer I -12 to +18 (<a href="https://www.landmarkscout.com/panzerkampfwagen-i-ausf-a-sd-kfz-101">one secondary page</a>), FT-17 -15 to +35 (range from the US copy, middle estimated).</li>
+<li>Distance in the sight: the commander calls it exactly, which a real one could not. When a known enemy is near the cross, two red points show where to hold; the numbered marks return without one. Shots needed for an anti-tank gun: <code>-- test guns</code> with <code>45</code> or <code>37</code> and <code>near</code> or <code>far</code>; picture: <code>res://scenes/battle.tscn -- distance</code>.</li>
+<li>Infantry: when men in a trench run is an estimate. They vanish after 14 seconds of running, and nobody surrenders yet. Your own squads never run by themselves.</li>
+<li>Hit camera: the crew of a destroyed gun stay at their places in the picture, and the gun does not come apart yet. Pictures and the cost of the window: <code>res://scenes/battle.tscn -- camera</code>; check: <code>-- test camera</code>.</li>
+<li>Damage marks: drawn by the paint, so dents do not change the outline, wheels and tracks carry none, and a mark sits on the plate only (no hole to look through). The box T-26 has simple stuck-on marks and does not blacken. Pictures: <code>res://scenes/test_range.tscn -- marks</code>; check: <code>-- test marks</code>; worst-case frame rate: <code>res://scenes/test_model.tscn -- tank ft17 bench marks</code>.</li>
+<li>The sight is a plain cross, not the real one. It opens wide and narrows, which real sights of the time did not. There is no tank interior.</li>
+<li>The gun's pivot is an estimate (the middle of the gun shield). It tilts from -12 to +25 degrees without visibly cutting into the turret; the ends of its range (-15 and +35) were not looked at.</li>
+<li>Paint schemes are French, museum and made-up ones. None is for Spain yet.</li>
+<li><code>convert_tank.py</code> was tried on the FT-17 and the Panzer I. It handles one turret and one gun mount; a tank without a turret (CV-33) and the Type 89 will need additions.</li>
+<li>Panzer I: how far the guns tilt (-12 to +18 degrees), turret speed and gun pivot are estimates. The two guns fire in turn. Its Spanish scheme rests partly on one forum post: the flags and the cross on the roof are unproven. Hatches do not open. Its interior exists in the source model but is not in the game yet.</li>
+<li>Worn paint on edges and rivets comes from the <code>_WEAR</code> data that the paint shop's <code>build_glb.py</code> adds to a model. A tank without it still converts, but its edges look unworn.</li>
+<li>Versions switch by distance only, without allowing for a zoomed gunsight.</li>
+</ul>
+<p class="next"><a class="btn plain" href="index.html">Next: The plan and its history</a></p></main></div>
+<footer><p>These are the working notes of the project, written as it was built. "The user", or "you" in the design, is the person who directs and tests the game. <a href="https://github.com/hitsujioyaji-cpu/interwar-tanks/blob/main/game/README.md">This document on GitHub</a></p></footer><script>
+const box=document.querySelector('#find'),out=document.querySelector('#found'),say=document.querySelector('#count');let all;
+const clean=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+box.addEventListener('input',async()=>{const q=box.value.trim().toLowerCase();if(q.length<3){out.replaceChildren();say.textContent='';return}
+try{all??=await(await fetch('search.json')).json()}catch{say.textContent='The search could not load. Try reloading the page.';return}
+if(q!==box.value.trim().toLowerCase())return;const w=q.split(/\s+/),hit=all.filter(s=>w.every(x=>(s.h+' '+s.t).toLowerCase().includes(x)));
+hit.sort((a,b)=>w.every(x=>b.h.toLowerCase().includes(x))-w.every(x=>a.h.toLowerCase().includes(x)));
+say.textContent=hit.length?hit.length+(hit.length==1?' section':' sections')+(hit.length>30?', first 30 shown':''):'Nothing found. Try another word.';
+out.innerHTML=hit.slice(0,30).map(s=>{const i=Math.max(0,s.t.toLowerCase().indexOf(w[0])-50);return `<li><a href="${s.u}">${clean(s.h)}</a><small>${clean(s.p)}</small><p>${i?'… ':''}${clean(s.t.slice(i,i+170))} …</p></li>`}).join('')});
+if(innerWidth<900)document.querySelector('aside details').open=false;
+</script></body></html>

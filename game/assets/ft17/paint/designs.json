@@ -1,0 +1,689 @@
+{
+ "tank": "ft17",
+ "parts": {
+  "hull": 0,
+  "turret": 1,
+  "running": 2,
+  "tail": 3,
+  "wheels": 4,
+  "tracks": 5,
+  "gun": 6,
+  "springs": 7,
+  "exhaust": 8,
+  "plates": 9
+ },
+ "designs": [
+  {
+   "set": "1918",
+   "name": "Late 1918, outlined",
+   "note": "Yellow, green and brown with a thin black line between them, as the Australian War Memorial describes this scheme.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#b3934a",
+      "#4d5b39",
+      "#6a4a33"
+     ],
+     "share": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "size": 560,
+     "stretch": 1,
+     "soft": 0,
+     "line": 15,
+     "ink": "#1c1c1a",
+     "seed": 11
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.25,
+     "rust": 0.2,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.3,
+     "mud": 0.15,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.15
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "square",
+     "suit": "heart",
+     "ink": "card",
+     "serial": "66412",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "1918",
+   "name": "Factory, four colours",
+   "note": "Artillery blue-grey, dark green, brown and pale ochre: the factory palette given by Landships. No two tanks were alike.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#6d7a80",
+      "#46543a",
+      "#5f4633",
+      "#c0a56b"
+     ],
+     "share": [
+      0.45,
+      0.55,
+      0.5,
+      0.5
+     ],
+     "size": 500,
+     "stretch": 1,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 5
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.25,
+     "rust": 0.2,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.3,
+     "mud": 0.15,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.15
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "circle",
+     "suit": "spade",
+     "ink": "card",
+     "serial": "67120",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "1918",
+   "name": "Factory, three colours",
+   "note": "Landships gives three or four factory colours. This one leaves out the blue-grey.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#46543a",
+      "#5f4633",
+      "#c0a56b"
+     ],
+     "share": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "size": 620,
+     "stretch": 1.3,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 21
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.25,
+     "rust": 0.2,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.3,
+     "mud": 0.15,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.15
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "triangle",
+     "suit": "club",
+     "ink": "card",
+     "serial": "69034",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "1918",
+   "name": "Artillery grey",
+   "note": "One colour all over. Modellers report that the first tanks left the factory in dark grey-blue; not confirmed.",
+   "design": {
+    "camo": {
+     "kind": "plain",
+     "cols": [
+      "#5d6a71"
+     ],
+     "share": [
+      0.5
+     ],
+     "size": 520,
+     "stretch": 1,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 3
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.25,
+     "rust": 0.2,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.3,
+     "mud": 0.15,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.15
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "none",
+     "suit": "none",
+     "ink": "card",
+     "serial": "66015",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "1918",
+   "name": "Undercoat",
+   "note": "The café au lait first coat that the Weald Foundation put on its restored tank.",
+   "design": {
+    "camo": {
+     "kind": "plain",
+     "cols": [
+      "#a58a66"
+     ],
+     "share": [
+      0.5
+     ],
+     "size": 520,
+     "stretch": 1,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 3
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0,
+     "rust": 0,
+     "streaks": 0,
+     "grime": 0.12,
+     "dust": 0,
+     "mud": 0,
+     "polish": 0.1,
+     "soot": 0,
+     "fade": 0
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "none",
+     "suit": "none",
+     "ink": "card",
+     "serial": "",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "Museum tanks",
+   "name": "Brussels",
+   "note": "Matched by eye to photos of the tank in the Brussels army museum, with its club on a white square.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#3e4741",
+      "#86664f",
+      "#5b4746"
+     ],
+     "share": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "size": 600,
+     "stretch": 1.25,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 8
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.2,
+     "rust": 0.3,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.15,
+     "mud": 0,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.15
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "square",
+     "suit": "club",
+     "ink": "card",
+     "serial": "",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "Museum tanks",
+   "name": "Saumur",
+   "note": "Matched by eye to photos of the tank in the Saumur armour museum: modern paint in strong colours.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#c8b065",
+      "#3f5443",
+      "#6e3b2c"
+     ],
+     "share": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "size": 640,
+     "stretch": 1.4,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 14
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0,
+     "rust": 0,
+     "streaks": 0,
+     "grime": 0.12,
+     "dust": 0,
+     "mud": 0,
+     "polish": 0.1,
+     "soot": 0,
+     "fade": 0
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "none",
+     "suit": "diamond",
+     "ink": "red",
+     "serial": "",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "Museum tanks",
+   "name": "Paris, bare grey-green",
+   "note": "The weathered tank at the Invalides, number 73523. Its present colour, not a wartime one.",
+   "design": {
+    "camo": {
+     "kind": "plain",
+     "cols": [
+      "#5b5c4c"
+     ],
+     "share": [
+      0.5
+     ],
+     "size": 520,
+     "stretch": 1,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 3
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.35,
+     "rust": 0.4,
+     "streaks": 0.5,
+     "grime": 0.3,
+     "dust": 0.3,
+     "mud": 0,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.5
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "square",
+     "suit": "diamond",
+     "ink": "card",
+     "serial": "73523",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "Made up",
+   "name": "Splinter",
+   "note": "",
+   "design": {
+    "camo": {
+     "kind": "splinter",
+     "cols": [
+      "#7f8a57",
+      "#43342a",
+      "#b5a688"
+     ],
+     "share": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "size": 620,
+     "stretch": 1,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 4
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.25,
+     "rust": 0.2,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.3,
+     "mud": 0.15,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.15
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "none",
+     "suit": "none",
+     "ink": "card",
+     "serial": "",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "Made up",
+   "name": "Desert bands",
+   "note": "",
+   "design": {
+    "camo": {
+     "kind": "bands",
+     "cols": [
+      "#c9b083",
+      "#7d4a30",
+      "#8f8a63"
+     ],
+     "share": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "size": 420,
+     "stretch": 1,
+     "soft": 30,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 9
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.4,
+     "rust": 0.15,
+     "streaks": 0.1,
+     "grime": 0.3,
+     "dust": 0.75,
+     "mud": 0.1,
+     "polish": 0.7,
+     "soot": 0.3,
+     "fade": 0.5
+    },
+    "mud": "#c0a67c",
+    "marks": {
+     "shape": "none",
+     "suit": "none",
+     "ink": "card",
+     "serial": "",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "Made up",
+   "name": "Whitewash",
+   "note": "",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#d8d4c6",
+      "#4d5b39"
+     ],
+     "share": [
+      0.72,
+      0.3
+     ],
+     "size": 300,
+     "stretch": 1,
+     "soft": 26,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 6
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#2f3338",
+     "springs": "#3b3b3a",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.6,
+     "rust": 0.35,
+     "streaks": 0.7,
+     "grime": 0.5,
+     "dust": 0.05,
+     "mud": 0.4,
+     "polish": 0.6,
+     "soot": 0.3,
+     "fade": 0
+    },
+    "mud": "#5d4833",
+    "marks": {
+     "shape": "none",
+     "suit": "none",
+     "ink": "card",
+     "serial": "",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  },
+  {
+   "set": "Made up",
+   "name": "Left to rust",
+   "note": "",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#b3934a",
+      "#4d5b39",
+      "#6a4a33"
+     ],
+     "share": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "size": 520,
+     "stretch": 1,
+     "soft": 0,
+     "line": 12,
+     "ink": "#1c1c1a",
+     "seed": 2
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "running": "camo",
+     "tail": "camo",
+     "wheels": "camo",
+     "tracks": "#5a4336",
+     "gun": "#5a4336",
+     "springs": "#5a4336",
+     "exhaust": "#4a3126"
+    },
+    "wear": {
+     "chips": 0.95,
+     "rust": 1,
+     "streaks": 0.9,
+     "grime": 0.75,
+     "dust": 0.45,
+     "mud": 0.35,
+     "polish": 0,
+     "soot": 0.7,
+     "fade": 0.85
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "shape": "none",
+     "suit": "none",
+     "ink": "card",
+     "serial": "",
+     "number": "",
+     "paint": "#e6e2d6"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+.godot/
+__pycache__/
+game/compare/pictures/*.png
+game/compare/*.glb
+*.log
+*.tmp

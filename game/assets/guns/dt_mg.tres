@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GunSpecs" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gun_specs.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "7.62 mm DT"
+calibre_mm = 7.62
+shell_kg = 0.0096
+velocity = 840.0
+drag = 0.0012
+pierce_100m = 7.0
+reload_s = 0.25
+spread_mrad = 3.0
+he_radius = 0.0
+automatic = true
+sources = "Checked 2026-12-26: DT machine gun beside the main gun: https://en.wikipedia.org/wiki/T-26
+ESTIMATES: everything else."

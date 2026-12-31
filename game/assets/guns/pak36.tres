@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="GunSpecs" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/gun_specs.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+title = "3.7 cm Pak 36"
+calibre_mm = 37.0
+shell_kg = 0.685
+velocity = 745.0
+drag = 0.0008
+pierce_100m = 45.0
+reload_s = 4.6
+spread_mrad = 0.5
+he_radius = 4.0
+automatic = false
+sources = "Checked 2026-12-26: 0.685 kg, 745 m/s (762 in another place), 13 rounds a minute, 30 degrees to each side: https://en.wikipedia.org/wiki/3.7_cm_Pak_36
+ESTIMATES: piercing (no table found), drag, spread, explosive reach."

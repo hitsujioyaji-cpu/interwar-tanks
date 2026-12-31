@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interwar Tanks</title>
+<meta name="description" content="A strategy game about 1930s tanks. Command from above, or climb into one of your own tanks and fight from inside. Work in progress, made in Godot.">
+<link rel="canonical" href="https://hitsujioyaji-cpu.github.io/interwar-tanks/">
+<meta property="og:title" content="Interwar Tanks"><meta property="og:description" content="A strategy game about 1930s tanks. Work in progress, made in Godot."><meta property="og:image" content="https://hitsujioyaji-cpu.github.io/interwar-tanks/img/hero.jpg">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="./">Interwar Tanks</a><nav><a href="#battle">The battle</a><a href="#tanks">The tanks</a><a href="#making">How it is made</a><a href="plan/">The plan</a><a href="https://github.com/hitsujioyaji-cpu/interwar-tanks">GitHub</a><a href="https://hitsujioyaji-cpu.github.io/dan_dattilio/#projects">Other projects</a></nav></header>
+<main>
+<section class="hero"><img src="img/hero.jpg" width="1600" height="696" alt="A Panzer I in three-colour camouflage bursts into sparks and flame on a dry hillside">
+<div class="say"><h1>Command the tanks, or climb inside one</h1><p>A strategy game about the armour of the 1930s, starting with the Spanish Civil War.</p>
+<p class="go"><a class="btn" href="https://github.com/hitsujioyaji-cpu/interwar-tanks#play-it">How to play it</a><a class="btn alt" href="plan/">Read the plan</a></p>
+<p class="note">Work in progress. One battle can be played. It runs on a PC with a graphics card, not in the browser, and you need the free Godot editor to start it.</p></div></section>
+
+<section class="band" id="battle"><h2>Take the ridge beyond the river</h2><p>You have a T-26, three Renault FT-17s and two squads. Two anti-tank guns are hidden on the other side, and three Panzer Is wait behind the ridge.</p>
+<div class="lands">
+<figure><img src="img/above.jpg" width="1100" height="619" loading="lazy" alt="Four tanks and two squads seen from above, beside a river and an olive grove"><figcaption><h3>From above</h3><p>Send tanks and infantry where you need them. You see only what they see. You can pause and still give orders.</p></figcaption></figure>
+<figure><img src="img/inside.jpg" width="1100" height="619" loading="lazy" alt="A narrow bright slit in dark steel shows a bridge, a road and hills"><figcaption><h3>From inside</h3><p>Climb into any of your tanks. You see less through the slit, but you choose the moment to fire. The battle goes on around you.</p></figcaption></figure>
+<figure><img src="img/sight.jpg" width="1100" height="619" loading="lazy" alt="A round gun sight on an anti-tank gun, with its distance and two red aiming points"><figcaption><h3>Through the sight</h3><p>Shells take time and drop. Your commander calls the distance, and two red points show where to hold.</p></figcaption></figure>
+<figure><img src="img/holes.jpg" width="1100" height="619" loading="lazy" alt="Two shell holes with torn edges and soot in the side of a Panzer I"><figcaption><h3>Damage that stays</h3><p>There are no health bars. A shell bounces, stops or goes through, and what it meets inside decides the rest. The holes stay for the whole battle.</p></figcaption></figure>
+</div></section>
+
+<section class="band" id="tanks"><h2>The tanks so far</h2><p>Ten nations and seventeen tanks are planned. The models are full-size reconstructions from photographs, reduced for the game.</p>
+<table class="specs"><thead><tr><th>Tank</th><th>State</th><th>In the battle</th></tr></thead><tbody>
+<tr><td>Renault FT-17</td><td>In the game</td><td>Slow and cheap, with a short 37 mm gun</td></tr>
+<tr><td>Panzer I Ausf. A</td><td>In the game</td><td>Two machine guns, deadly to infantry but not to tanks</td></tr>
+<tr><td>T-26</td><td>Modelled, still a plain box in the game</td><td>45 mm gun, the strongest on the field</td></tr>
+<tr><td>CV-33</td><td>Modelled, not in the game yet</td><td>A very small machine-gun carrier without a turret</td></tr></tbody></table></section>
+
+<section class="band dark" id="making"><h2>How it is made</h2>
+<div class="cols"><p>A person directs the game and plays each step before the next one starts. Claude Code writes the program, the shaders and the conversion scripts. The tanks are modelled in Plasticity from photographs.</p>
+<p>Automatic tests drive the tanks, fire the guns and play whole battles. Many values are still estimates, and the plan says which. It also keeps the ideas that were thrown away.</p></div>
+<p class="go"><a class="btn" href="plan/">Read the plan and its history</a><a class="btn alt" href="https://github.com/hitsujioyaji-cpu/interwar-tanks">See the code</a></p></section>
+</main>
+<footer><p>Made in <a href="https://godotengine.org">Godot</a>. Code and art under the MIT licence. The battle shown is made up. Markings appear for their history only.</p></footer></body></html>

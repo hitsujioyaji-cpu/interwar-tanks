@@ -1,0 +1,1286 @@
+{
+ "tank": "panzer1",
+ "parts": {
+  "hull": 0,
+  "turret": 1,
+  "running": 2,
+  "fender": 3,
+  "cage": 3,
+  "trough": 3,
+  "wheels": 4,
+  "tracks": 5,
+  "gun": 6,
+  "tools": 7,
+  "silencer": 8,
+  "floor": 9,
+  "fit": 9,
+  "seats": 9,
+  "ammo": 9,
+  "radio": 9,
+  "cyl": 9,
+  "crank": 9,
+  "air": 9,
+  "pipes": 9,
+  "gear": 9,
+  "fans": 9,
+  "tanks": 9
+ },
+ "designs": [
+  {
+   "set": "1935–37",
+   "name": "Three colours",
+   "note": "Earth yellow, brown and green with black lines 1 to 3 cm wide: the German army pattern until July 1937. Every tank had its own layout. The playing card was a sign tried in those years; its place on the turret is a guess.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#a8854b",
+      "#5b3b29",
+      "#4d5b3a"
+     ],
+     "share": [
+      0.5,
+      0.46,
+      0.46
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 0,
+     "line": 18,
+     "ink": "#1c1c1a",
+     "seed": 21
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.2,
+     "rust": 0.18,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.25,
+     "mud": 0.12,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.12
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "none",
+     "front": true,
+     "number": "",
+     "style": "full",
+     "hull": "",
+     "suit": "spade",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "1935–37",
+   "name": "Soft edges",
+   "note": "The same three colours sprayed with soft borders, the other way the rules allowed. The chequered ring marked a commander on manoeuvres; its exact height is a guess.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#a8854b",
+      "#5b3b29",
+      "#4d5b3a"
+     ],
+     "share": [
+      0.5,
+      0.46,
+      0.46
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 70,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 8
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.2,
+     "rust": 0.18,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.25,
+     "mud": 0.12,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.12
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "none",
+     "front": true,
+     "number": "",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": true,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "1935–37",
+   "name": "Factory fresh",
+   "note": "Three colours without signs.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#a8854b",
+      "#5b3b29",
+      "#4d5b3a"
+     ],
+     "share": [
+      0.5,
+      0.46,
+      0.46
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 0,
+     "line": 18,
+     "ink": "#1c1c1a",
+     "seed": 12
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0,
+     "rust": 0,
+     "streaks": 0,
+     "grime": 0.12,
+     "dust": 0,
+     "mud": 0,
+     "polish": 0.1,
+     "soot": 0,
+     "fade": 0
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "none",
+     "front": true,
+     "number": "",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "1937–41",
+   "name": "Grey and brown",
+   "note": "Dark grey with one third dark brown, borders sprayed soft. Ordered in July 1937, and for every tank in November 1938. The two are hard to tell apart in old photos.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#474c50",
+      "#3f3029"
+     ],
+     "share": [
+      0.5,
+      0.36
+     ],
+     "size": 820,
+     "stretch": 0.9,
+     "soft": 50,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 5
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.2,
+     "rust": 0.18,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.25,
+     "mud": 0.12,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.12
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "none",
+     "front": true,
+     "number": "223",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "5",
+     "unitc": "#a3201c",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "1937–41",
+   "name": "Poland 1939",
+   "note": "Solid white crosses, ordered shortly before the war, and a white panel for aircraft. The number is made up.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#474c50",
+      "#3f3029"
+     ],
+     "share": [
+      0.5,
+      0.36
+     ],
+     "size": 820,
+     "stretch": 0.9,
+     "soft": 50,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 14
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.4,
+     "rust": 0.3,
+     "streaks": 0.4,
+     "grime": 0.45,
+     "dust": 0.28,
+     "mud": 0.2,
+     "polish": 0.75,
+     "soot": 0.5,
+     "fade": 0.25
+    },
+    "mud": "#6e5f4c",
+    "marks": {
+     "cross": "solid",
+     "front": true,
+     "number": "431",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": true,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "1937–41",
+   "name": "Crosses dulled",
+   "note": "White crosses made good targets, so crews painted them yellow or smeared them with mud.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#474c50",
+      "#3f3029"
+     ],
+     "share": [
+      0.5,
+      0.36
+     ],
+     "size": 820,
+     "stretch": 0.9,
+     "soft": 50,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 27
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.4,
+     "rust": 0.3,
+     "streaks": 0.4,
+     "grime": 0.45,
+     "dust": 0.28,
+     "mud": 0.2,
+     "polish": 0.75,
+     "soot": 0.5,
+     "fade": 0.25
+    },
+    "mud": "#5d4833",
+    "marks": {
+     "cross": "yellow",
+     "front": true,
+     "number": "642",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "1937–41",
+   "name": "France 1940",
+   "note": "The open cross on sides and rear, ordered in October 1939. Brown patches were only dropped in the summer of 1940.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#474c50",
+      "#3f3029"
+     ],
+     "share": [
+      0.5,
+      0.36
+     ],
+     "size": 820,
+     "stretch": 0.9,
+     "soft": 50,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 33
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.4,
+     "rust": 0.3,
+     "streaks": 0.4,
+     "grime": 0.45,
+     "dust": 0.28,
+     "mud": 0.2,
+     "polish": 0.75,
+     "soot": 0.5,
+     "fade": 0.25
+    },
+    "mud": "#6e5f4c",
+    "marks": {
+     "cross": "open",
+     "front": false,
+     "number": "213",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "1937–41",
+   "name": "All grey",
+   "note": "One coat of dark grey, to save paint, from the summer of 1940.",
+   "design": {
+    "camo": {
+     "kind": "plain",
+     "cols": [
+      "#45494c"
+     ],
+     "share": [
+      0.5
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 3
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.2,
+     "rust": 0.18,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.25,
+     "mud": 0.12,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.12
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "open",
+     "front": false,
+     "number": "115",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "1937–41",
+   "name": "North Africa",
+   "note": "Yellow-brown with one third grey-green, ordered in March 1941 for all vehicles in Libya. No photo of an Ausf. A in it was checked.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#b1976a",
+      "#7b7a62"
+     ],
+     "share": [
+      0.5,
+      0.38
+     ],
+     "size": 700,
+     "stretch": 0.9,
+     "soft": 70,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 9
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.4,
+     "rust": 0.3,
+     "streaks": 0.4,
+     "grime": 0.45,
+     "dust": 0.7,
+     "mud": 0.08,
+     "polish": 0.75,
+     "soot": 0.5,
+     "fade": 0.25
+    },
+    "mud": "#c3a673",
+    "marks": {
+     "cross": "black",
+     "front": false,
+     "number": "134",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "Abroad",
+   "name": "Spain",
+   "note": "Tanks for the Nationalists arrived in German paint; one source says three colours, another grey. Flags on turret front and back and an X on the roof come from a forum post, so treat them as unproven.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#a8854b",
+      "#5b3b29",
+      "#4d5b3a"
+     ],
+     "share": [
+      0.5,
+      0.46,
+      0.46
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 50,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 41
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.4,
+     "rust": 0.3,
+     "streaks": 0.4,
+     "grime": 0.45,
+     "dust": 0.28,
+     "mud": 0.2,
+     "polish": 0.75,
+     "soot": 0.5,
+     "fade": 0.25
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "none",
+     "front": true,
+     "number": "",
+     "style": "full",
+     "hull": "211",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "spain",
+     "roof": true,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "Abroad",
+   "name": "Nanjing 1937",
+   "note": "Fifteen went to China in June 1937, almost certainly in three colours, worn and faded in the photos. 312 is a real number: it is on the back of one in a Japanese photo. Many had Soviet guns.",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#a8854b",
+      "#5b3b29",
+      "#4d5b3a"
+     ],
+     "share": [
+      0.5,
+      0.46,
+      0.46
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 40,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 17
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#3b3b3a",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.4,
+     "rust": 0.5,
+     "streaks": 0.4,
+     "grime": 0.45,
+     "dust": 0.6,
+     "mud": 0.2,
+     "polish": 0.75,
+     "soot": 0.5,
+     "fade": 0.75
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "none",
+     "front": true,
+     "number": "",
+     "style": "full",
+     "hull": "312",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "Abroad",
+   "name": "Munster museum",
+   "note": "Matched by eye to photos of the tank in the German Tank Museum. A modern repaint.",
+   "design": {
+    "camo": {
+     "kind": "plain",
+     "cols": [
+      "#4b5052"
+     ],
+     "share": [
+      0.5
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 3
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0,
+     "rust": 0,
+     "streaks": 0,
+     "grime": 0.12,
+     "dust": 0,
+     "mud": 0,
+     "polish": 0.1,
+     "soot": 0,
+     "fade": 0
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "solid",
+     "front": true,
+     "number": "112",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "Abroad",
+   "name": "El Goloso museum",
+   "note": "Matched by eye to a photo of the tank near Madrid. A modern repaint.",
+   "design": {
+    "camo": {
+     "kind": "plain",
+     "cols": [
+      "#8f999d"
+     ],
+     "share": [
+      0.5
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 3
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.2,
+     "rust": 0.18,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.25,
+     "mud": 0.12,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.3
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "none",
+     "front": true,
+     "number": "",
+     "style": "full",
+     "hull": "211",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "spain",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "Made up",
+   "name": "Snow",
+   "note": "",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#dcd9cf",
+      "#45494c"
+     ],
+     "share": [
+      0.68,
+      0.36
+     ],
+     "size": 420,
+     "stretch": 0.9,
+     "soft": 34,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 6
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.5,
+     "rust": 0.3,
+     "streaks": 0.7,
+     "grime": 0.5,
+     "dust": 0.05,
+     "mud": 0.3,
+     "polish": 0.6,
+     "soot": 0.3,
+     "fade": 0
+    },
+    "mud": "#5d4833",
+    "marks": {
+     "cross": "open",
+     "front": true,
+     "number": "322",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "Made up",
+   "name": "Splinter",
+   "note": "",
+   "design": {
+    "camo": {
+     "kind": "splinter",
+     "cols": [
+      "#8d9292",
+      "#4d5b3a",
+      "#5b3b29"
+     ],
+     "share": [
+      0.5,
+      0.46,
+      0.46
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 0,
+     "line": 0,
+     "ink": "#1c1c1a",
+     "seed": 4
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#2f3338",
+     "tools": "#3b3b3a",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.2,
+     "rust": 0.18,
+     "streaks": 0.2,
+     "grime": 0.3,
+     "dust": 0.25,
+     "mud": 0.12,
+     "polish": 0.5,
+     "soot": 0.3,
+     "fade": 0.12
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "none",
+     "front": true,
+     "number": "",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  },
+  {
+   "set": "Made up",
+   "name": "Left to rust",
+   "note": "",
+   "design": {
+    "camo": {
+     "kind": "patches",
+     "cols": [
+      "#a8854b",
+      "#5b3b29",
+      "#4d5b3a"
+     ],
+     "share": [
+      0.5,
+      0.46,
+      0.46
+     ],
+     "size": 620,
+     "stretch": 0.9,
+     "soft": 0,
+     "line": 18,
+     "ink": "#1c1c1a",
+     "seed": 2
+    },
+    "parts": {
+     "hull": "camo",
+     "turret": "camo",
+     "fender": "camo",
+     "running": "camo",
+     "wheels": "camo",
+     "cage": "camo",
+     "trough": "camo",
+     "silencer": "#5a4336",
+     "tracks": "#4c4642",
+     "gun": "#5a4336",
+     "tools": "#5a4336",
+     "lining": "#ddd2b0",
+     "low": "#7f8672",
+     "floor": "#7f8672",
+     "fit": "#ddd2b0",
+     "seats": "#4a3325",
+     "ammo": "#3b3b3a",
+     "radio": "#45494c",
+     "crank": "#6d7274",
+     "cyl": "#77756f",
+     "air": "#45494c",
+     "pipes": "#5a4336",
+     "gear": "#6d7274",
+     "fans": "#5d6a5a",
+     "tanks": "#7a3a2c"
+    },
+    "wear": {
+     "chips": 0.95,
+     "rust": 1,
+     "streaks": 0.9,
+     "grime": 0.75,
+     "dust": 0.45,
+     "mud": 0.35,
+     "polish": 0,
+     "soot": 0.7,
+     "fade": 0.85
+    },
+    "mud": "#a08a68",
+    "marks": {
+     "cross": "none",
+     "front": true,
+     "number": "",
+     "style": "full",
+     "hull": "",
+     "suit": "none",
+     "ring": false,
+     "unit": "",
+     "unitc": "#e9e6dc",
+     "deck": false,
+     "sign": "none",
+     "roof": false,
+     "paint": "#e9e6dc"
+    }
+   }
+  }
+ ]
+}
